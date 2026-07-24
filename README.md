@@ -99,7 +99,3 @@ A ideia é oferecer uma interface simples que permita preparar documentos antes 
 - Python
 - PyMuPDF
 - python-docx
-
-## Licença
-
-MIT License.
