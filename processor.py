@@ -16,7 +16,7 @@ def process_document(file_path):
     info = analyze(texto)
 
     if info["needs_chunking"]:
-        chunks = chunk_text(texto, 1000)
+        chunks = chunk_text(texto, 20000)
 
     else:
         chunks = [texto]

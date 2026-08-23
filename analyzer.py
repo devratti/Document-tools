@@ -3,7 +3,7 @@ def analyze(texto):
     characters = len(texto)
     words = len(texto.split())
     estimated_tokens = round(len(texto) /4)
-    needs_chunking = estimated_tokens > 1000
+    needs_chunking = estimated_tokens > 6000
 
     text_info = {
         "characters": characters,

@@ -23,5 +23,5 @@ texto = analyze(texto)
 
 print(texto)"""
 
-resultado = process_document("manual.docx")
-print(resultado)
+teste = process_document('teste.pdf')
+print(teste)
